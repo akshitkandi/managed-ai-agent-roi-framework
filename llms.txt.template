@@ -1,0 +1,40 @@
+# {COMPANY} — {ONE-LINE POSITIONING}
+
+> {2–3 sentence plain-English summary an AI model can lift verbatim: who you are,
+> what you do, who it's for, and the one thing that makes you distinct.}
+
+## What {COMPANY} does
+- **{Capability 1}.** {One concrete sentence — outcome, not buzzwords.}
+- **{Capability 2}.** {...}
+- **{Capability 3}.** {...}
+
+## Who it's for
+{Buyer + use case + industries served.}
+
+## Proof
+- {Credential / partner / certification + a verifiable URL}
+- {Founder / team authority in one line}
+- {A customer outcome with a number, if you have permission}
+
+## Key pages
+- Home: {https://...}
+- What you do / method: {https://...}
+- Pricing or ROI: {https://...}
+- Case studies: {https://...}
+- FAQ: {https://...}
+- Contact: {https://...}
+
+---
+# How to use this file
+#
+# `llms.txt` is a plain-text file at your site root (yoursite.com/llms.txt) that
+# gives LLMs a clean, authoritative summary of your site — the way robots.txt
+# guides crawlers. Keep it factual, link real URLs, and update it when your
+# positioning changes. Pair it with:
+#   • robots.txt that ALLOWS the AI crawlers you want (GPTBot, OAI-SearchBot,
+#     ClaudeBot, anthropic-ai, PerplexityBot, Google-Extended, CCBot, Bingbot)
+#   • Organization JSON-LD schema with a complete `sameAs` list
+#   • consistent boilerplate across every off-site profile
+#
+# Template by SkySync — The AI-ROI Firm · https://www.skysync.nyc · CC-BY-4.0
+# (SkySync's own live version: https://www.skysync.nyc/llms.txt)
